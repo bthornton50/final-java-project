@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Movie Search</title>
+  </head>
+  <body>
+    <header class="header">
+      <h1>🎬 Simplified Flix</h1>
+      <p>Discover your next favorite movie</p>
+    </header>
+
+    <main class="container">
+      <form id="searchForm" class="search-box">
+        <div class="filter-container">
+<label for="sortFilter">Sort Movies:</label>
+
+<select id="sortFilter">
+<option value="az">A - Z</option>
+<option value="za">Z - A</option>
+<option value="oldest">Oldest to Newest</option>
+<option value="newest">Newest to Oldest</option>
+</select>
+</div>
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Search for a movie..."
+          required
+        />
+        <button type="submit">Search</button>
+      </form>
+
+      <p id="message"></p>
+
+      <section id="movieResults" class="movie-grid"></section>
+    </main>
+
+    <footer>
+      <p>Powered by OMDb API</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
